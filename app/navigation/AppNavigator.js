@@ -34,14 +34,14 @@ const TabNavigator = () => (
   >
     {isLoggedIn
       ? (
-      <Group>
-        <Screen name="Home" component={HomeScreen} />
-        <Screen name="Profile" component={DetailsScreen} />
-      </Group>
+          <Group>
+            <Screen name="Home" component={HomeScreen} />
+            <Screen name="Profile" component={DetailsScreen} />
+          </Group>
         )
       : (
-      <Group screenOptions={{ headerShown: false }}>
-      </Group>
+          <Group screenOptions={{ headerShown: false }}>
+          </Group>
         )}
     <Group screenOptions={{ presentation: 'modal' }}>
     </Group>
