@@ -27,6 +27,8 @@ npm run setup -- --color teal --style pill
 |---|---|
 | `orange` (default), `blue`, `teal`, `purple` | `rounded` (default): 4px corners<br>`sharp`: square corners, 2px borders, heavy headings<br>`pill`: 24px corners, lighter headings |
 
+![All color and style presets](docs/screenshots/themes.png)
+
 After setup, customize colors in `app/config/theme.json` (an [Eva color palette](https://colors.eva.design)) and style in `app/config/mapping.json` (UI Kitten [custom mapping](https://akveo.github.io/react-native-ui-kitten/docs/design-system/customize-mapping) tokens such as `border-radius`, `border-width`, and font weights).
 
 # What's included
