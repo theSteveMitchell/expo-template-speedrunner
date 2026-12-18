@@ -1,6 +1,6 @@
 # Speedrunner for Expo
 
-Speedrunner is an Expo / React Native template that automates the obvious parts of a new react native app. 
+Speedrunner is an Expo / React Native template that automates the obvious parts of a new React Native app.
 
 # Usage
 
@@ -16,18 +16,19 @@ npx expo install --fix
 npx expo start
 ```
 
-The video below shows your new app launching and running.
+# What's included
 
-# What's included:
+1. Expo SDK 58 with React Native 0.88 and React 19.
+2. UI Kitten components with Eva icons and a custom color theme (`app/config/theme.json`).
+3. React Navigation with bottom tabs, using a UI Kitten tab bar.
+4. Sample Home and Profile screens.
+5. A starter splash screen, app icon, and adaptive icon.
+6. ESLint with neostandard plus React, React Hooks, and React Native plugins (`npm run lint`).
+7. Starter application structure (`app/config`, `app/navigation`, `app/screens`) with `app/` and `config/` import aliases.
 
-1. UI-Kitten for ready-built components.
-2. React-nativigation with bottom tabs.
-3. A starter splash screen
-4. A login page with Google/Apple/Facebook or SMS login 
-5. A sample Home screen and Profile screen
-6. Jest for testing
-7. ESlint 
-8. Starter application structure.
-9. Travis CI configuration, with tests, lint, and audit steps
+# Roadmap
 
-(None of this is done.)
+1. A login page with Google/Apple/Facebook or SMS login.
+2. Jest for testing.
+3. CI configuration with test, lint, and audit steps.
+4. A demo video showing a new app launching and running.

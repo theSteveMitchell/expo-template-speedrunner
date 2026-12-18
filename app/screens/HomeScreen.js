@@ -1,13 +1,11 @@
-import React from 'react'
-import { SafeAreaView } from 'react-native'
+import { SafeAreaView } from 'react-native-safe-area-context'
 import { Button, Layout } from '@ui-kitten/components'
+import { styles } from 'app/screens/styles'
 
-export const HomeScreen = ({ navigation }) => {
-  return (
-    <Layout style={{ flex: 1 }}>
-      <SafeAreaView style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
-        <Button>OPEN DETAILS</Button>
-      </SafeAreaView>
-    </Layout>
-  )
-}
+export const HomeScreen = ({ navigation }) => (
+  <Layout style={styles.screen}>
+    <SafeAreaView style={styles.centered}>
+      <Button onPress={() => navigation.navigate('Profile')}>OPEN PROFILE</Button>
+    </SafeAreaView>
+  </Layout>
+)
