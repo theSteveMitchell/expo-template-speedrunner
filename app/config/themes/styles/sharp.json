@@ -1,0 +1,14 @@
+{
+  "strict": {
+    "border-radius": 0,
+    "border-width": 2,
+    "text-heading-1-font-weight": "900",
+    "text-heading-2-font-weight": "900",
+    "text-heading-3-font-weight": "900",
+    "text-heading-4-font-weight": "900",
+    "text-heading-5-font-weight": "900",
+    "text-heading-6-font-weight": "900",
+    "text-subtitle-1-font-weight": "700",
+    "text-subtitle-2-font-weight": "700"
+  }
+}
