@@ -1,55 +1,36 @@
-import React from 'react'
 import { NavigationContainer } from '@react-navigation/native'
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs'
-import { HomeScreen } from 'app/screens/HomeScreen'
-import { DetailsScreen } from 'app/screens/ProfileScreen'
 import { BottomNavigation, BottomNavigationTab, Icon } from '@ui-kitten/components'
+import { HomeScreen } from 'app/screens/HomeScreen'
+import { ProfileScreen } from 'app/screens/ProfileScreen'
 
-const PersonIcon = (props) => (
-  <Icon name='person-outline' {...props} />
-)
+const HomeIcon = (props) => <Icon name='home-outline' {...props} />
+const PersonIcon = (props) => <Icon name='person-outline' {...props} />
 
-const HomeIcon = (props) => (
-  <Icon name='home-outline' {...props} />
-)
-
-const { Navigator, Group, Screen } = createBottomTabNavigator()
-const isLoggedIn = true
+const { Navigator, Screen } = createBottomTabNavigator()
 
 const BottomTabBar = ({ navigation, state }) => (
   <BottomNavigation
     selectedIndex={state.index}
-    onSelect={index => navigation.navigate(state.routeNames[index])}>
-    <BottomNavigationTab title='Home' icon={HomeIcon}/>
-    <BottomNavigationTab title='Profile' icon={PersonIcon}/>
+    onSelect={index => navigation.navigate(state.routeNames[index])}
+  >
+    <BottomNavigationTab title='Home' icon={HomeIcon} />
+    <BottomNavigationTab title='Profile' icon={PersonIcon} />
   </BottomNavigation>
 )
 
 const TabNavigator = () => (
   <Navigator
     tabBar={props => <BottomTabBar {...props} />}
-    screenOptions={{
-      headerShown: false
-    }}
+    screenOptions={{ headerShown: false }}
   >
-    {isLoggedIn
-      ? (
-          <Group>
-            <Screen name="Home" component={HomeScreen} />
-            <Screen name="Profile" component={DetailsScreen} />
-          </Group>
-        )
-      : (
-          <Group screenOptions={{ headerShown: false }}>
-          </Group>
-        )}
-    <Group screenOptions={{ presentation: 'modal' }}>
-    </Group>
+    <Screen name='Home' component={HomeScreen} />
+    <Screen name='Profile' component={ProfileScreen} />
   </Navigator>
 )
 
 export const AppNavigator = () => (
   <NavigationContainer>
-    <TabNavigator/>
+    <TabNavigator />
   </NavigationContainer>
 )

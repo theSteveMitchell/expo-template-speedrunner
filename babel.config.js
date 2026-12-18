@@ -9,7 +9,6 @@ module.exports = function (api) {
           root: ['./'],
           alias: {
             app: './app/',
-            tests: './tests/',
             config: './app/config/'
           }
         }

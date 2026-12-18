@@ -7,6 +7,7 @@ import globals from 'globals'
 export default [
   ...neostandard({ ignores: ['node_modules/**', '.expo/**', 'dist/**'] }),
   react.configs.flat.recommended,
+  react.configs.flat['jsx-runtime'],
   {
     plugins: {
       'react-hooks': reactHooks,
