@@ -35,5 +35,14 @@
     "globals": "^17.15.0",
     "neostandard": "^0.14.2"
   },
-  "private": true
+  "private": true,
+  "files": [
+    "app",
+    "assets",
+    "App.js",
+    "app.json",
+    "babel.config.js",
+    "eslint.config.mjs",
+    ".gitignore"
+  ]
 }
