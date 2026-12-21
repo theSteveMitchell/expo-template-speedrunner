@@ -1,0 +1,12 @@
+{
+  "label": "Space Grotesk",
+  "package": "@expo-google-fonts/space-grotesk",
+  "prefix": "SpaceGrotesk",
+  "faces": {
+    "300": "300Light",
+    "400": "400Regular",
+    "500": "500Medium",
+    "600": "600SemiBold",
+    "700": "700Bold"
+  }
+}

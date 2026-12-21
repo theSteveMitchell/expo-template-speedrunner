@@ -1,0 +1,11 @@
+{
+  "label": "Lora",
+  "package": "@expo-google-fonts/lora",
+  "prefix": "Lora",
+  "faces": {
+    "400": "400Regular",
+    "500": "500Medium",
+    "600": "600SemiBold",
+    "700": "700Bold"
+  }
+}

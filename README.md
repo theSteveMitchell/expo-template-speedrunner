@@ -17,10 +17,10 @@ npm run setup
 npx expo start
 ```
 
-`npm run setup` asks for a color preset and a visual style, writes them to `app/config/`, then removes the unused presets and itself. To skip the prompts, pass both options:
+`npm run setup` asks for a color preset, a visual style, and a font, writes them to `app/config/`, then removes the unused presets and itself. To skip the prompts, pass all three options:
 
 ```shell
-npm run setup -- --color teal --style pill
+npm run setup -- --color teal --style pill --font nunito
 ```
 
 | Colors | Styles |
@@ -29,12 +29,16 @@ npm run setup -- --color teal --style pill
 
 ![All color and style presets](docs/screenshots/themes.png)
 
-After setup, customize colors in `app/config/theme.json` (an [Eva color palette](https://colors.eva.design)) and style in `app/config/mapping.json` (UI Kitten [custom mapping](https://akveo.github.io/react-native-ui-kitten/docs/design-system/customize-mapping) tokens such as `border-radius`, `border-width`, and font weights).
+**Fonts:** `system` (default), `inter`, `nunito`, `space-grotesk`, `lora`. Picking a Google Font installs only that font's `@expo-google-fonts` package and loads just the weights your style uses, behind the splash screen. Each text style gets the face nearest its weight (Space Grotesk and Lora top out at 700).
+
+![All font and style presets](docs/screenshots/fonts.png)
+
+After setup, customize colors in `app/config/theme.json` (an [Eva color palette](https://colors.eva.design)) and style in `app/config/mapping.json` (UI Kitten [custom mapping](https://akveo.github.io/react-native-ui-kitten/docs/design-system/customize-mapping) tokens such as `border-radius`, `border-width`, and the font face for each text style). Font files to load are listed in `app/config/fonts.js`.
 
 # What's included
 
 1. Expo SDK 58 with React Native 0.88 and React 19.
-2. UI Kitten components with Eva icons, plus color and style presets chosen at setup.
+2. UI Kitten components with Eva icons, plus color, style, and font presets chosen at setup.
 3. React Navigation with bottom tabs, using a UI Kitten tab bar.
 4. Sample Home and Profile screens.
 5. A starter splash screen, app icon, and adaptive icon.

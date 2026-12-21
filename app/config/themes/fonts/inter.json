@@ -1,0 +1,14 @@
+{
+  "label": "Inter",
+  "package": "@expo-google-fonts/inter",
+  "prefix": "Inter",
+  "faces": {
+    "300": "300Light",
+    "400": "400Regular",
+    "500": "500Medium",
+    "600": "600SemiBold",
+    "700": "700Bold",
+    "800": "800ExtraBold",
+    "900": "900Black"
+  }
+}
