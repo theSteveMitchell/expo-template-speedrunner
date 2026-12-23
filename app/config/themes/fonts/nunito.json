@@ -1,0 +1,14 @@
+{
+  "label": "Nunito",
+  "package": "@expo-google-fonts/nunito",
+  "prefix": "Nunito",
+  "faces": {
+    "300": "300Light",
+    "400": "400Regular",
+    "500": "500Medium",
+    "600": "600SemiBold",
+    "700": "700Bold",
+    "800": "800ExtraBold",
+    "900": "900Black"
+  }
+}
